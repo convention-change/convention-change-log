@@ -7,7 +7,7 @@ require (
 	github.com/aymerick/raymond v2.0.2+incompatible
 	github.com/bar-counter/slog v1.4.1
 	github.com/bmatcuk/doublestar/v4 v4.10.4
-	github.com/elliotchance/orderedmap/v2 v2.7.0
+	github.com/elliotchance/orderedmap/v2 v2.8.0
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/gookit/color v1.6.3
 	github.com/sebdah/goldie/v2 v2.8.0
